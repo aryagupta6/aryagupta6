@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi! I am currently exploring about data analytics and have started learning python libraries in its roadmap.<br>I am also learning React side by side and making To-Do-List app.<br>
+Hi! I am currently exploring about data analytics and have started learning python libraries in its roadmap.<br>I am also learning full stack development.<br>
 
 
 ## 🌐 Socials:
